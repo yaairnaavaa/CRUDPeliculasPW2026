@@ -3,6 +3,9 @@ const app = express();
 
 // Middleware para recibir JSON
 app.use(express.json());
+// Middleware para permitir conexiones desde fuera de localhost o servidor
+app.use(cors());
+
 
 // ID
 let siguienteId = 3;
